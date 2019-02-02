@@ -1,4 +1,6 @@
 When running for the first time, first go into Options, Settings:
+
+[[images/1-OptionsSettings.PNG|Settings Form]]
  
 You will need to enter your TNDS username and password, and the local path where you want to download the files to.
 You probably won’t want to use any of the default locations, provided as an example, so click the … button to the right of the location dropdown to define a new location. Clicking Add creates a new entry based on the Tendring (Essex) – BBox entry:
