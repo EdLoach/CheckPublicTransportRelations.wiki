@@ -6,7 +6,7 @@ I try and use these rules:
 * If Naptan Status isn't "del" and naptan:verified=no then update name and type if they differ
 * If Naptan Status isn't "del" but physically_present = yes, then update type if needed. If names differ move node name to old_name put naptan name in name field and add to the OSM note to check name when checking present. 
 
-When surveying stop notes from above rules, first see [https://wiki.openstreetmap.org/wiki/NaPTAN/Surveying_and_Merging_NaPTAN_and_OSM_data|the OSM wiki notes from the original NaPTAN import], then consider the points below:
+When surveying stop notes from above rules, first see [the OSM wiki notes from the original NaPTAN import](https://wiki.openstreetmap.org/wiki/NaPTAN/Surveying_and_Merging_NaPTAN_and_OSM_data), then consider the points below:
 
 * If old_name is still on the stop when surveyed then move the naptan name to not:name and move old_name back to name. 
 * If a bus stop is physically present for any naptan:BusStopType other than MKD, add physically_present=yes
